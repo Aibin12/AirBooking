@@ -1,0 +1,7 @@
+Hello {{ first_name|default:"Traveler" }},
+
+We regret to inform you that your AirBooking account request ({{ email }}) was not approved at this time.
+{% if reason %}
+Reason: {{ reason }}
+{% endif %}
+If you believe this was a mistake, please contact support.

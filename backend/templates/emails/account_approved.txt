@@ -1,0 +1,8 @@
+Hello {{ first_name|default:"Traveler" }},
+
+Your AirBooking account ({{ email }}) has been approved by an administrator!
+
+You can now sign in and start searching and booking flights:
+{{ login_url }}
+
+Thank you for choosing AirBooking.

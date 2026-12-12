@@ -1,0 +1,14 @@
+# Direct dependencies (verified via pip freeze on Python 3.12)
+Django==5.2.20
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0
+celery==5.7.0
+redis==8.2.0
+django-environ==0.14.0
+drf-spectacular==0.30.0
+packaging==26.4  # required by kombu 5.7 Redis transport
+requests==2.34.2
+
+# Optional: Uncomment when switching DATABASE_URL from SQLite to PostgreSQL
+# psycopg[binary]==3.2.4
